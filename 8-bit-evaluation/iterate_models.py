@@ -10,14 +10,14 @@ def run_bash_command(model_id, language):
     try:
         # Construct the bash command
         python_file = 'evaluate_models_bg.py' if 'bg' == language else 'evaluate_models.py'
-        model_dir = f"/home/ubuntu/dimiterg/MMLU-{language}/outputs/{model_id}"
+        model_dir = f"<DIR>/MMLU-{language}/outputs/{model_id}"
         if os.path.exists(model_dir + "/completed.txt"):
             print(f"Skipping completed model {model_id}")
         else:
             print(f"File {model_dir + '/completed.txt'} doesn't exist")
             print(f"Running model {model_id}")
             command = "bash -c \"" + \
-                    "pushd /home/ubuntu/dimiterg && " + \
+                    "pushd <DIR> && " + \
                     f"mkdir -p '{model_dir}' && " + \
                     f"python {python_file} '{model_id}' >'{model_dir}/stdout.txt' 2>'{model_dir}/stderr.txt'" + \
                     "\""
@@ -33,13 +33,13 @@ def run_bash_command(model_id, language):
 
         file_name = f"{language}_good_prompt_" + model_id.replace('/', '_') + ".tar"
         command = "bash -c \"" + \
-                "pushd /home/ubuntu/dimiterg && " + \
+                "pushd <DIR> && " + \
                 f"tar cvf \'{file_name}\' \'MMLU-{language}/outputs/{model_id}/\'\""
         result = subprocess.run(command, shell=True, check=True, text=True, capture_output=True)
         print("Command output:", result.stdout)
         print("Command error:", result.stderr)
 
-        upload_to_dropbox.upload_results('/home/ubuntu/dimiterg/' + file_name)
+        upload_to_dropbox.upload_results('<DIR>/' + file_name)
 
     except Exception as e:
         stack_trace = traceback.format_exc()
