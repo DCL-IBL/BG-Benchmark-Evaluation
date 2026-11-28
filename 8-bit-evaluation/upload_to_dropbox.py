@@ -3,9 +3,9 @@ import time
 import os
 
 # Best practice: Store these in your Cloud Provider's 'Environment Variables'
-APP_KEY = 'm3mus1bmj690fgb'
-APP_SECRET = 'nbmo37ssjcqc887'
-REFRESH_TOKEN = 'l_WONtSPXLgAAAAAAAAAAZOYxf1MkADJsCxCCxrbNW6UaLaHnueRkCTj606UHKb1'
+APP_KEY = 'YOUR_APP_KEY'
+APP_SECRET = 'YOUR_APP_SECRET'
+REFRESH_TOKEN = 'YOUR_TOKEN'
 
 def get_filename(file_path):
     # os.path.basename returns the last part of the path
