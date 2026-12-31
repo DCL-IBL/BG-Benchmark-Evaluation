@@ -1,0 +1,427 @@
+file	question_no	label	label2	manual	wording_rule	question
+0001_aheloy-2	1	CAUSAL		CAUSAL		Какви неприятности носи на Симеон възстановяването на Зоя Карбонопсина на трона?
+0001_aheloy-2	2	PARAPHRASE		PARAPHRASE		Каква е основната цел на византийската стратегия през 917 г.?
+0001_aheloy-2	3	PARAPHRASE		PARAPHRASE		Защо византийците решават да действат с част от редовните войски и провинциални контингенти?
+0001_aheloy-2	4	CAUSAL		CAUSAL		С какво авторът обяснява неточните данни за българската армия в предишните изследвания?
+0001_aheloy-2	5	PARAPHRASE		PARAPHRASE		Какво е отношението на Симеон към маджарите в контекста на византийската заплаха?
+0001_aheloy-2	6	GENERALISATION		GENERALISATION		Каква роля отрежда авторът на комитатите в организацията на българската армия?
+0001_aheloy-2	7	CAUSAL		CAUSAL		С какво авторът обяснява забавянето на византийското настъпление през лятото на 917 г.?
+0001_aheloy-2	8	CAUSAL		CAUSAL		Каква е основната причина според текста Симеон да не хвърли цялата си военна мощ в битката при Ахелой?
+0001_aheloy-2	9	PARAPHRASE		PARAPHRASE		Каква е ролята на Михайло Вишевич в конфликта между България и Византия?
+0001_aheloy-2	10	INFERENCE		INFERENCE		Какво се има предвид под Via Pontica?
+0001_aheloy-2	11	CAUSAL		CAUSAL		Каква е причината византийците да тръгнат на поход през 917 г.?
+0001_aheloy-2	12	INFERENCE		INFERENCE		На кое от изброените Симеон отговаря с дипломация?
+0001_aheloy-2	13	INFERENCE		INFERENCE		Кое от следните твърдения за подготовката на антибългарската коалиция съответства напълно на текста?
+0002_akordirane-na-choveshkata-dusha	6	INFERENCE		OTHER: Truth of a statement		Кое от твърденията е вярно според текста?
+0002_akordirane-na-choveshkata-dusha	7	INFERENCE		INFERENCE		Ако музиката е необходима за мисълта, както храната за стомаха, какво може да се заключи за връзката между музиката и интелекта?
+0003_aktivnost-na-podzemnite-vulkani	6	CAUSAL		CAUSAL		Коя е основната причина за издигането на магмата от земната мантия към земната кора?
+0003_aktivnost-na-podzemnite-vulkani	8	INFERENCE		INFERENCE		Ако Африка и Европа продължават да се отдалечават от Америка, какво можем да заключим за бъдещото разположение на континентите?
+0003_aktivnost-na-podzemnite-vulkani	9	INFERENCE		INFERENCE		Ако земната топлинна енергия е основен източник на силите, движещи земните плочи, какво можем да заключим за бъдещето на тези сили?
+0003_aktivnost-na-podzemnite-vulkani	10	INFERENCE		INFERENCE		Ако в едни участъци земната кора се раздалечава, а в други се сблъсква, какво можем да заключим за общото ѝ поведение?
+0003_aktivnost-na-podzemnite-vulkani	13	INFERENCE		OTHER: Truth of a statement		Кае твърдение е вярно според текста за земната мантия и за произхода на магмата?
+0003_aktivnost-na-podzemnite-vulkani	14	INFERENCE		INFERENCE		Какво следва от данните за количеството магма, изхвърляна годишно в морските дълбини?
+0004_aktivnost-na-podzemnite-vulkani-2	14	NEGATION		INFERENCE	NEGATION	Кое от следните заключения не може да се изведе от информацията в текста?
+0005_amerika-1	1	INFERENCE		INFERENCE		Защо испанците първоначално не приписват създаването на империите на ацтеките и маите на местното население?
+0005_amerika-1	4	PARAPHRASE		PARAPHRASE		Кое твърдение за вика „Тиера! Тиера!“ съответства най-точно на приведения откъс?
+0005_amerika-1	5	INFERENCE		INFERENCE		Какво може да се заключи за научните методи през XVI век въз основа на текста?
+0005_amerika-1	7	INFERENCE		INFERENCE		Какво може да се предположи за социалния статус на хората, които са писали в ръкописния писмовник от Котел?
+0005_amerika-1	8	INFERENCE		INFERENCE		Какво може да се заключи за отношението на автора към идеята, че Америка е открита от изгубените израилеви племена?
+0005_amerika-1	10	INFERENCE		INFERENCE		Какво може да се заключи от текста за влиянието на Испания върху откриването и колонизацията на Америка?
+0005_amerika-1	11	GENERALISATION		GENERALISATION		Кое е вярно според текста?
+0005_amerika-1	14	INFERENCE		INFERENCE		Как авторът се отнася към „доказателствата“ за християнско влияние у маите и древните мексиканци?
+0005_amerika-1	15	INFERENCE		INFERENCE		Въз основа на какво се предполага, че бележката от Котел е преведена от гръцки учебник?
+0009_arheoastronomiya-2	1	CALCULATION		CALCULATION		Защо на всеки две или три години в лунно-слънчевия календар се добавя тринадесети месец?
+0009_arheoastronomiya-2	5	CALCULATION		CALCULATION		Колко звезди разпознават траките по небето според Йорданес и с какво той обяснява това число?
+0009_arheoastronomiya-2	9	INFERENCE		OTHER: Comparison of statements		Каква находка открива Ст. Чохаджиев през 1984 г. край с. Слатина и с какво се отличава тя от откритието на Х. Тодорова?
+0011_astronomiyata-na-drevniya-vavilon-2	1	PARAPHRASE		PARAPHRASE		Какво е основното различие между астрономията и астрологията според текста?
+0011_astronomiyata-na-drevniya-vavilon-2	2	PARAPHRASE		PARAPHRASE		Защо според автора асирийците са се интересували от астрономически наблюдения?
+0011_astronomiyata-na-drevniya-vavilon-2	3	INFERENCE		INFERENCE		Каква роля отрежда авторът на споменатата в текста библиотека в проучването на асирийската астрология?
+0011_astronomiyata-na-drevniya-vavilon-2	4	INFERENCE		INFERENCE		За какво според текста е послужило описаното слънчево затъмнение?
+0011_astronomiyata-na-drevniya-vavilon-2	5	GENERALISATION		GENERALISATION		Какъв е парадоксът, представен чрез примера с алхимията?
+0011_astronomiyata-na-drevniya-vavilon-2	6	INFERENCE		INFERENCE		Какво прави 19-годишният лунно-слънчев календар по-точен от 8-годишния?
+0011_astronomiyata-na-drevniya-vavilon-2	7	PARAPHRASE		PARAPHRASE		Каква е позицията на Нойгебауер относно откриването на сароския цикъл?
+0011_astronomiyata-na-drevniya-vavilon-2	8	PARAPHRASE		PARAPHRASE		Какво представлява зоната на затъмненията според текста?
+0011_astronomiyata-na-drevniya-vavilon-2	9	CALCULATION		CALCULATION		Колко е дълъг сароският цикъл?
+0011_astronomiyata-na-drevniya-vavilon-2	10	INFERENCE		INFERENCE		Какво се променя във вавилонската астрономия след разгрома на Асирия?
+0011_astronomiyata-na-drevniya-vavilon-2	11	SEQUENCE		INFERENCE	SEQUENCE	Кое твърдение за хронологията съответства на текста?
+0011_astronomiyata-na-drevniya-vavilon-2	12	CALCULATION		CALCULATION		Ако едно астрономическо наблюдение е направено 160 години след затъмнението, споменато в текста, следователно според автора то попада:
+0014_astronomiyata-v-drevniya-kitay	1	PARAPHRASE		PARAPHRASE		С какво авторът обяснява факта, че астрономите от Вавилон и Египет, за разлика от китайските, са останали неизвестни?
+0014_astronomiyata-v-drevniya-kitay	2	INFERENCE		INFERENCE		Какъв извод за отношението на владетелите към астрономите позволява разказаната в текста легенда?
+0014_astronomiyata-v-drevniya-kitay	3	INFERENCE		INFERENCE		Каква е вероятната причина за използването на 60-годишен цикъл в китайския календар?
+0014_astronomiyata-v-drevniya-kitay	4	INFERENCE		INFERENCE		Какъв извод може да се направи за астрономическите познания на китайците от IV в. пр. н. е., предвид факта, че са създали звездна карта с 800 звезди?
+0014_astronomiyata-v-drevniya-kitay	5	PARAPHRASE		PARAPHRASE		Коя съществена разлика между китайската и вавилонската астрономия може да се изведе от текста?
+0014_astronomiyata-v-drevniya-kitay	6	PARAPHRASE		PARAPHRASE		Какъв извод може да се направи за отношението на китайците към кометите?
+0014_astronomiyata-v-drevniya-kitay	8	NEGATION		INFERENCE	NEGATION	Какво предимство на китайската астрономия пред гръцката и европейската не се изтъква в текста?
+0014_astronomiyata-v-drevniya-kitay	9	INFERENCE		INFERENCE		Какъв извод може да се направи за китайския начин на измерване на времето?
+0014_astronomiyata-v-drevniya-kitay	10	INFERENCE		INFERENCE		Какъв извод за положението на астрономите в обществото може да се направи от текста?
+0014_astronomiyata-v-drevniya-kitay	11	INFERENCE		INFERENCE		Кое твърдение от текста е вярно?
+0014_astronomiyata-v-drevniya-kitay	12	PARAPHRASE		PARAPHRASE		Какво може да се заключи от текста относно времевата разлика между разбирането за същността на Вечерницата и Зорницата от вавилонските и от китайските астрономи?
+0015_atanasov-1	3	INFERENCE		INFERENCE		Каква роля играе Алън Тюринг в историята, разказана в текста?
+0015_atanasov-1	4	INFERENCE		INFERENCE		Защо „Спъри Ранд“ не обжалва решението на съдията Ларсон?
+0015_atanasov-1	5	INFERENCE		INFERENCE		Какво пречи на Атанасов да получи световна слава веднага след решението на съдията?
+0015_atanasov-1	6	INFERENCE		INFERENCE		Какъв е основният аргумент на съдията Ларсон за недействителността на патента?
+0015_atanasov-1	7	INFERENCE		INFERENCE		Какъв извод може да се направи за ролята на патентите в развитието на технологиите според текста?
+0015_atanasov-1	8	INFERENCE		INFERENCE		Кого признава съдията Ларсон за първосъздател на принципите зад ENIAC?
+0015_atanasov-1	9	PARAPHRASE		PARAPHRASE		Какво е направил А. Берке, което допринася за оценката на гения на Атанасов?
+0015_atanasov-1	10	GENERALISATION		GENERALISATION		Какво показва фактът, че истината за Атанасов е излязла наяве чак след години?
+0015_atanasov-1	11	INFERENCE		INFERENCE		Кой извод за ролята на „Колос“ следва от текста?
+0015_atanasov-1	12	PARAPHRASE		PARAPHRASE		Каква оценка дава авторът на текста по отношение на Джон У. Моукли?
+0019_atlantida-e-navsyakade	1	PARAPHRASE		PARAPHRASE		По кой въпрос се разминават атлантолозите, макар всички да приемат реалността на изчезналия свят?
+0019_atlantida-e-navsyakade	2	PARAPHRASE		PARAPHRASE		Какво обединява възгледите на Термие, Форбес и Хагемайстер според текста?
+0019_atlantida-e-navsyakade	3	GENERALISATION		GENERALISATION		Кое от обобщенията предава вярно съпоставката между различните възгледи, представени в текста?
+0019_atlantida-e-navsyakade	4	PARAPHRASE		PARAPHRASE		Какъв аргумент използва Норов, за да подкрепи твърдението си за местонахождението на Атлантида?
+0019_atlantida-e-navsyakade	5	CAUSAL		CAUSAL		Какво откритие предизвика версията за „черноморската Атлантида“?
+0019_atlantida-e-navsyakade	6	INFERENCE		INFERENCE		Каква е основната цел на автора при изброяването на многобройните предположения за Атлантида?
+0019_atlantida-e-navsyakade	7	CAUSAL		CAUSAL		Какво обяснение за съдбата на Атлантида предлага хипотезата на Никола Бонев?
+0019_atlantida-e-navsyakade	8	INFERENCE		INFERENCE		Какво предполага текста за отношението между Платоновите „Диалози“ и други утопични произведения?
+0019_atlantida-e-navsyakade	9	INFERENCE		INFERENCE		Каква е основната причина за разногласията между атлантолозите, според текста?
+0019_atlantida-e-navsyakade	10	PARAPHRASE		PARAPHRASE		Как е осмислена Атлантида според текста?
+0019_atlantida-e-navsyakade	11	NEGATION		INFERENCE	NEGATION	Какъв извод НЕ може да се направи от твърдението „Атлантида е навсякъде, където има човешка мечта, човешка надежда, човешка жажда за познание“?
+0019_atlantida-e-navsyakade	12	NEGATION		INFERENCE	NEGATION	Кое от твърденията не може да се изведе от представената в текста позиция на Норов?
+0019_atlantida-e-navsyakade	13	GENERALISATION		GENERALISATION		По какъв начин научният резултат от Сухумската експедиция е свързан с първоначалната ѝ цел?
+0020_balgariya-i-moreto	13	CAUSAL		CAUSAL		Как се поражда интересът на Северин към България?
+0020_balgariya-i-moreto	14	CAUSAL		CAUSAL		Какво е отношението на Северин към находките в созополския музей?
+0021_bitova-himiya-za-potrebiteli	1	INFERENCE		INFERENCE		Каква друга функция имат консервантите, използвани в козметиката, освен удължаването на срока на годност?
+0021_bitova-himiya-za-potrebiteli	2	PARAPHRASE		PARAPHRASE		Защо изследването, свързващо парабените с рака на гърдата, е дискредитирано?
+0021_bitova-himiya-za-potrebiteli	3	PARAPHRASE		PARAPHRASE		Каква е основната опасност от феноксиетанола и хлорфенезина?
+0021_bitova-himiya-za-potrebiteli	4	PARAPHRASE		PARAPHRASE		Как авторът описва веществото, получено при разграждането на феноксиетанола, и какво действие му приписва?
+0021_bitova-himiya-za-potrebiteli	5	PARAPHRASE		PARAPHRASE		Какъв е проблемът с използването на формалдехид при кератиново изправяне?
+0021_bitova-himiya-za-potrebiteli	6	PARAPHRASE		PARAPHRASE		Какво предимство и какъв недостатък на етеричните масла като консерванти посочва авторът?
+0021_bitova-himiya-za-potrebiteli	7	PARAPHRASE		PARAPHRASE		Кои от споменатите в текста етерични масла авторът препоръчва да се използват с повишено внимание?
+0021_bitova-himiya-za-potrebiteli	8	PARAPHRASE		PARAPHRASE		Според текста кое вещество е най-вероятната причина за поява на сърбеж и обрив след употреба на даден козметичен продукт?
+0021_bitova-himiya-za-potrebiteli	9	PARAPHRASE		PARAPHRASE		Какъв е основният недостатък на монотерпените и сесквитерпените?
+0021_bitova-himiya-za-potrebiteli	10	INFERENCE		INFERENCE		Какъв е парадоксът, свързан с употребата на феноксиетанол?
+0021_bitova-himiya-za-potrebiteli	11	INFERENCE		INFERENCE		Ако консервантите предотвратяват развитието на кожни инфекции, можем ли да заключим, че не съществуват козметични продукти, които не съдържат консерванти?
+0021_bitova-himiya-za-potrebiteli	12	INFERENCE		INFERENCE		Ако хлорфенезинът не проявява висока токсичност, какъв извод може да направим въз основа на текста?
+0022_bitova-himiya-za-potrebiteli-2	1	PARAPHRASE		PARAPHRASE		Каква е основната цел на ароматизаторите в козметиката?
+0022_bitova-himiya-za-potrebiteli-2	2	INFERENCE		INFERENCE		Защо Европейският съюз не изисква пълно разкриване на състава на ароматите?
+0022_bitova-himiya-za-potrebiteli-2	3	PARAPHRASE		PARAPHRASE		Какво представляват „носещите вещества“ в козметиката?
+0022_bitova-himiya-za-potrebiteli-2	4	CAUSAL		CAUSAL		Защо спиртът е популярен в козметичната индустрия, въпреки потенциалните си вреди?
+0022_bitova-himiya-za-potrebiteli-2	5	PARAPHRASE		PARAPHRASE		Какво представляват детергентите в козметиката?
+0022_bitova-himiya-za-potrebiteli-2	6	GENERALISATION		GENERALISATION		Каква е разликата между мастните и нискомолекулните алкохоли?
+0022_bitova-himiya-za-potrebiteli-2	7	CAUSAL		CAUSAL		Какъв е основният проблем със сулфатите в козметиката?
+0022_bitova-himiya-za-potrebiteli-2	8	PARAPHRASE		PARAPHRASE		Каква е ролята на силиконите в продуктите за коса?
+0022_bitova-himiya-za-potrebiteli-2	9	GENERALISATION		GENERALISATION		Какъв е основният проблем с акрилатните перли, използвани при ексфолиране?
+0022_bitova-himiya-za-potrebiteli-2	10	PARAPHRASE		PARAPHRASE		Кое изискване е ключово при избора на козметика за бебетата?
+0022_bitova-himiya-za-potrebiteli-2	11	INFERENCE		INFERENCE		Кое от следните твърдения може да се заключи със сигурност от текста?
+0022_bitova-himiya-za-potrebiteli-2	12	INFERENCE		INFERENCE		Ако продуктът е предназначен за бебета, какво е най-важно да се избягва в състава му?
+0022_bitova-himiya-za-potrebiteli-2	13	INFERENCE		INFERENCE		Кое сравнение между съставки вярно отразява информацията в текста?
+0022_bitova-himiya-za-potrebiteli-2	14	NEGATION		GENERALISATION	NEGATION	Кое твърдение не съответства на информацията в текста?
+0040_falshifikati-2	1	PARAPHRASE		PARAPHRASE		Какво според текста подтиква херцог Филип Орлеански да въведе Джон Ло в икономиката на Франция?
+0040_falshifikati-2	2	PARAPHRASE		PARAPHRASE		Защо според текста Джон Ло, привлечен да реши проблема с кралските дългове, се превръща в „завършен фалшификатор“?
+0040_falshifikati-2	3	PARAPHRASE		PARAPHRASE		Каква е реакцията на хората, когато Джон Ло пуска в обращение поредната партида банкноти без покритие?
+0040_falshifikati-2	4	INFERENCE		INFERENCE		Какъв извод следва от текста за връзката между идеята на Джон Ло и появата на фалшификаторите на банкноти?
+0040_falshifikati-2	5	INFERENCE		INFERENCE		Какво може да се заключи от текста за случая с Уилям Вохам?
+0040_falshifikati-2	6	PARAPHRASE		PARAPHRASE		Как според текста се различава наказанието за фалшификаторите в миналото и през ХХ век?
+0040_falshifikati-2	8	INFERENCE		INFERENCE		Какъв извод може да се направи от сравнението между отделните фалшификатори и правителствата?
+0040_falshifikati-2	9	PARAPHRASE		PARAPHRASE		На какво се основава оправданието на граф Пюизе за отпечатването на пари от „Кореспонданс“?
+0040_falshifikati-2	10	INFERENCE		INFERENCE		Какъв е общият извод, който може да се направи въз основа на разгледаните случаи на фалшификация на пари?
+0043_falshifikati-5	1	INFERENCE		INFERENCE		Пред какъв избор е изправено английското правителство, когато научава за операция „Бернхард“, и какво показва развитието на събитията?
+0043_falshifikati-5	2	PARAPHRASE		PARAPHRASE		Каква според текста е целта на операция „Бернхард“ и как на практика се използват резултатите от нея?
+0043_falshifikati-5	3	PARAPHRASE		PARAPHRASE		Какво показва съдбата на ръководителите на операция „Бернхард“ след края на войната?
+0043_falshifikati-5	4	INFERENCE		INFERENCE		Кое свойство на копринените нишки според текста затруднява фалшификаторите?
+0043_falshifikati-5	5	PARAPHRASE		PARAPHRASE		Какво според текста представлява фотомакрографията и какво позволява да се установи?
+0043_falshifikati-5	6	CAUSAL		CAUSAL		Защо според текста фалшива банкнота, неотличима от истинската на дневна светлина, се открива под ултравиолетова светлина?
+0043_falshifikati-5	7	PARAPHRASE		PARAPHRASE		Какво според текста представлява флуоресценцията и защо е полезна при разпознаването на фалшиви банкноти?
+0043_falshifikati-5	8	PARAPHRASE		PARAPHRASE		Каква информация може да се получи чрез рентгеново облъчване на банкнотите?
+0043_falshifikati-5	9	INFERENCE		PARAPHRASE, INFERENCE		Какво предимство дава използването на инфрачервена фотография при разпознаването на фалшиви банкноти?
+0043_falshifikati-5	10	INFERENCE		INFERENCE		Защо според текста развитието на международния туризъм налага внедряването на съвременни методи за разпознаване на фалшиви банкноти?
+0047_geografskite-otkritiya-i-korabite	1	INFERENCE		INFERENCE		С какво се различава според текста пътят, по който Колумб и Васко да Гама търсят Индия?
+0047_geografskite-otkritiya-i-korabite	2	INFERENCE		INFERENCE		Какво може да се заключи от текста за това как местното население в Новия свят възприема испанците?
+0047_geografskite-otkritiya-i-korabite	3	INFERENCE		INFERENCE		Каква е основната разлика между пътешествията на Колумб и Васко да Гама според текста?
+0047_geografskite-otkritiya-i-korabite	4	PARAPHRASE		PARAPHRASE		Какво следва според текста от това, че след всяко откритие старите карти се поправят?
+0047_geografskite-otkritiya-i-korabite	5	PARAPHRASE		PARAPHRASE		Какъв е основният резултат от плаването от 1519 г. според текста?
+0047_geografskite-otkritiya-i-korabite	6	PARAPHRASE		PARAPHRASE		Каква е ролята на Пигафета в пътешествието на Магелан според текста?
+0049_gladiatori	4	PARAPHRASE		PARAPHRASE		Какво според автора най-често подтиква свободни хора сами да се откажат от свободата си заради арената?
+0049_gladiatori	5	PARAPHRASE		PARAPHRASE		Каква присъда са изтърпявали осъдените на гладиаторските игри?
+0049_gladiatori	6	INFERENCE		INFERENCE		За какво служат представленията по време на обедната почивка на гладиаторските игри?
+0049_gladiatori	7	PARAPHRASE		PARAPHRASE		Какво се случва обикновено с гладиатор, който години наред успява да оцелява на арената?
+0049_gladiatori	8	PARAPHRASE		PARAPHRASE		Как се отнасят организаторите към убитите гладиатори?
+0049_gladiatori	9	PARAPHRASE		PARAPHRASE		Какво се разбира под „виртус“ според текста?
+0049_gladiatori	10	PARAPHRASE		PARAPHRASE		Как според автора отслабването на Рим се отразява на зрелищата на арената?
+0049_gladiatori	11	NEGATION		INFERENCE	NEGATION	Кое от твърденията не е вярно спрямо текста?
+0049_gladiatori	12	INFERENCE		INFERENCE		Кое от твърденията за зрелищата и насилието в Рим е вярно според текста?
+0050_grebnite-korabi	11	INFERENCE		INFERENCE		На кое от следните допускания се основава оценката на автора за мореходните умения на норманите?
+0050_grebnite-korabi	12	INFERENCE		INFERENCE		12. Кое от следните заключения относно галерите следва от информацията в текста?
+0063_kakvo-vizhdat-zhivotnite	13	INFERENCE		INFERENCE		Кое от следните твърдения е вярно според информацията в текста?
+0063_kakvo-vizhdat-zhivotnite	14	NEGATION		INFERENCE	NEGATION	Кое от следните твърдения не следва логически от текста?
+0063_kakvo-vizhdat-zhivotnite	15	INFERENCE		INFERENCE		Кое от следните твърдения следва логически от информацията в текста?
+0064_kakvo-vizhdat-zhivotnite-2	13	GENERALISATION		GENERALISATION		Кое е общото между пчелата и бика според текста?
+0068_karavelite	1	INFERENCE		INFERENCE		Какви изводи за живота на борда на каравелите могат да се направят от текста?
+0068_karavelite	2	INFERENCE		INFERENCE		Каква е ролята на кралския нотариус на каравелата според текста?
+0068_karavelite	3	GENERALISATION		GENERALISATION		Каква е ролята на оръдията на каравелите според текста?
+0068_karavelite	4	INFERENCE		INFERENCE		Какво показва информацията в текста за участието на Португалия в търговията с роби?
+0068_karavelite	5	INFERENCE		INFERENCE		Какво според текста в най-голяма степен подтиква португалците да търсят нов морски път?
+0068_karavelite	6	INFERENCE		INFERENCE		Каква е основната цел на Енрико Мореплавателят?
+0068_karavelite	7	INFERENCE		INFERENCE		Какъв извод може да се направи от текста за въздействието на португалската търговия с роби върху африканските народи?
+0068_karavelite	8	INFERENCE		INFERENCE		Какъв извод може да се направи за откриването на нос Добра Надежда въз основа на текста?
+0068_karavelite	9	PARAPHRASE		PARAPHRASE		Каква е основната функция на серпантината на каравелата според текста?
+0068_karavelite	10	PARAPHRASE		PARAPHRASE		Каква роля изпълняват офицерите по време на нападение според текста?
+0085_kremen-yavorov-1	1	PARAPHRASE		PARAPHRASE		Каква според текста е причината Мина да бъде отведена в санаториум?
+0085_kremen-yavorov-1	2	PARAPHRASE		PARAPHRASE		Какво е отношението на Мина към утехите на майка ѝ?
+0085_kremen-yavorov-1	3	INFERENCE		INFERENCE		Ако Яворов е подал заявление за командировка на 15 май, а получава заповедта в началото на юли, можем ли да заключим, че той е пътувал до Париж преди получаването на заповедта?
+0085_kremen-yavorov-1	4	INFERENCE		INFERENCE		Какво може да се заключи от телеграмата на Кольо за състоянието на Мина?
+0085_kremen-yavorov-1	5	INFERENCE		INFERENCE		Какво може да се заключи за характера на Балабанов от начина, по който се държи с Яворов?
+0085_kremen-yavorov-1	6	INFERENCE		INFERENCE		Каква е реакцията на Яворов, когато Балабанов го моли да отложи пътуването си, защото майката на Мина заминава с Петко?
+0085_kremen-yavorov-1	7	PARAPHRASE		PARAPHRASE		Защо според текста край дюните при Берк са построени множество санаториуми?
+0085_kremen-yavorov-1	8	INFERENCE		INFERENCE		Какво показва последната реплика на Мина за нейното душевно състояние?
+0085_kremen-yavorov-1	9	PARAPHRASE		PARAPHRASE		Какво показва текстът за отношението на семейството на Мина към пътуването на Яворов?
+0085_kremen-yavorov-1	10	INFERENCE		OTHER: Combination of information		Какво е участието на братята на Мина в събитията, описани в текста?
+0086_kremen-yavorov-2	13	INFERENCE		INFERENCE		Какво подсказва детайлът, че Лора е сложила на масата портрета на детето си?
+0086_kremen-yavorov-2	15	INFERENCE		OTHER: Comparison of statements		По какво се различава тълкуването на бягството на Лора от страна на обществото и от страна на нейните защитници?
+0086_kremen-yavorov-2	16	SEQUENCE		OTHER: Sequence of events	SEQUENCE	Коя е правилната последователност на събитията според текста?
+0096_letyashtata-sheyna	1	GENERALISATION		GENERALISATION		Какво е основното предимство на еърборда пред традиционните шейни, според текста?
+0096_letyashtata-sheyna	2	CALCULATION		CALCULATION		С колко километра в час рекордът надвишава скоростта, която ентусиастите превишават според текста?
+0096_letyashtata-sheyna	3	GENERALISATION	PARAPHRASE	PARAPHRASE, GENERALISATION		Какво според текста прави еърборда подходящ за начинаещи?
+0096_letyashtata-sheyna	4	INFERENCE		OTHER: Metaphor		Какво е общото между еърборда и Дядо Коледа според текста?
+0096_letyashtata-sheyna	5	PARAPHRASE		PARAPHRASE		Каква според текста е основната причина еърбордът да завладява бързо склоновете по света?
+0096_letyashtata-sheyna	6	GENERALISATION		GENERALISATION		Какво означава изразът „с главата напред“, когато става дума за еърборда?
+0096_letyashtata-sheyna	7	PARAPHRASE		PARAPHRASE		Защо според автора теглото на еърборда е предимство и за кого е особено важно то?
+0096_letyashtata-sheyna	8	INFERENCE		INFERENCE		Каква е основната функция на дръжките на еърборда?
+0096_letyashtata-sheyna	9	INFERENCE		OTHER: Metaphor		Какво означава „безтегловност“ в изречението за ентусиастите, които планират „едва ли не в безтегловност по повърхността на леда“?
+0096_letyashtata-sheyna	10	INFERENCE		INFERENCE		Как контузията на Джо Щайнер се отразява на особеностите на еърборда, описани в текста?
+0103_marazov-traki-2	1	GENERALISATION		GENERALISATION		Каква е основната характеристика на карнавалната структура, описана в текста?
+0103_marazov-traki-2	2	PARAPHRASE		PARAPHRASE		Каква е връзката между „говедарите“ и Дионис според текста?
+0103_marazov-traki-2	3	INFERENCE		INFERENCE		Защо според текста е важно, че лозата се появява първо в „граничната“ овчарска среда?
+0103_marazov-traki-2	4	INFERENCE		INFERENCE		Ако името на Ликург етимологично се извежда от „вълк“, какво можем да предположим за неговия характер според текста?
+0103_marazov-traki-2	5	PARAPHRASE		PARAPHRASE		Какво е основното значение на „вика“ в контекста на мита за Ликург и Дионис?
+0103_marazov-traki-2	6	INFERENCE		INFERENCE		Ако въвеждането на лозарството не е основната причина за сблъсъка между Ликург и Дионис, каква друга причина може да бъде изведена от текста?
+0103_marazov-traki-2	7	PARAPHRASE		PARAPHRASE		Каква е връзката между понятията „гост“ и „чужденец“ в гръцкия език, според текста?
+0103_marazov-traki-2	8	PARAPHRASE		PARAPHRASE		Каква функция има според текста митът за Ликург и Дионис?
+0103_marazov-traki-2	9	INFERENCE		INFERENCE		Текстът споменава, че Нон нарича Дионис „рогато дете“. Какво значи това?
+0103_marazov-traki-2	10	PARAPHRASE		PARAPHRASE		Ако Дионис винаги е „чужд“ и „външен“, какво можем да заключим за неговата роля в обществото според текста?
+0130_naukata-potvarzhdava-legendata-2	1	INFERENCE		INFERENCE		Какво предизвиква първоначалните спорове след доклада на Термие?
+0130_naukata-potvarzhdava-legendata-2	2	PARAPHRASE		PARAPHRASE		Какво подсказва разположението на Азорските и Канарските острови?
+0130_naukata-potvarzhdava-legendata-2	3	GENERALISATION		GENERALISATION		Какво впечатление оставят скалистите брегове на островите в Атлантическия океан?
+0130_naukata-potvarzhdava-legendata-2	4	INFERENCE		INFERENCE		Какво означават „подводните каньони“, открити в Атлантическия океан?
+0130_naukata-potvarzhdava-legendata-2	5	INFERENCE		INFERENCE		Какъв извод може да се направи въз основа на находката, открита на голяма дълбочина край архипелага?
+0130_naukata-potvarzhdava-legendata-2	6	PARAPHRASE		PARAPHRASE		Какво е основното значение на работата на Луи Жермен?
+0130_naukata-potvarzhdava-legendata-2	7	CAUSAL		CAUSAL		С какво се обяснява появата на нови островчета в Атлантическия океан и тяхното бързо заливане от водата?
+0130_naukata-potvarzhdava-legendata-2	8	INFERENCE		INFERENCE		Защо сходният геоложки строеж на европейското и американското крайбрежие подкрепя хипотезата за потънала суша?
+0130_naukata-potvarzhdava-legendata-2	9	GENERALISATION		GENERALISATION		Какво доказва палеоботаниката за флората в Европа и Северна Америка в миналото?
+0130_naukata-potvarzhdava-legendata-2	10	GENERALISATION		GENERALISATION		Какво доказва палеозоологията за фауната в Европа и Северна Америка през ледниковия период?
+0130_naukata-potvarzhdava-legendata-2	11	INFERENCE		INFERENCE		Каква е причината за постоянното издигане на нови малки острови над повърхността на Атлантика?
+0130_naukata-potvarzhdava-legendata-2	12	NEGATION		INFERENCE	NEGATION	Кой от аргументите не е споменат в текста в подкрепа на хипотезата за потънала суша в Атлантика?
+0133_neftat-2	3	GENERALISATION		GENERALISATION		Какво е общото между откритите нефтоносни райони, споменати в текста?
+0133_neftat-2	4	CAUSAL		CAUSAL		Защо теорията за органичния произход на нефта не може да обясни големите залежи?
+0133_neftat-2	6	CAUSAL		CAUSAL		Защо фактът, че нефтът е по-лек от водата, е важен за аргументацията на автора?
+0133_neftat-2	7	INFERENCE		INFERENCE		Какво би трябвало да е съдържанието на въглеводороди в пластовете, за да се подкрепи теорията за органичния произход на нефта според текста?
+0133_neftat-2	8	INFERENCE		INFERENCE		Какво заключение може да се направи за връзката между дълбочината на сондиране и откриването на нефт?
+0133_neftat-2	10	INFERENCE		INFERENCE		Какъв извод може да се направи за връзката между строежа на земните пластове и наличието на нефт въз основа на текста?
+0133_neftat-2	11	INFERENCE		INFERENCE		Какво би трябвало да показват сондажите, ако теорията за органичния произход на нефта беше вярна?
+0133_neftat-2	13	INFERENCE		INFERENCE		Към какъв извод води изчислението, направено в текста за някои залежи в Татария?
+0133_neftat-2	14	INFERENCE		OTHER: Evaluation/opinion		Как авторът оценява промените, които привържениците на органичната теория внасят в нея след критиката?
+0136_nepobedeniyat-2	11	NEGATION		INFERENCE	NEGATION	Кое от следните заключения не е изводимо от текста?
+0136_nepobedeniyat-2	12	NEGATION		INFERENCE	NEGATION	Кое от следните твърдения за творчеството на Хемингуей не следва от информацията в текста?
+0136_nepobedeniyat-2	13	INFERENCE		INFERENCE		Как може да се обясни признанието на Хемингуей, че по време на живота си в Париж е имал „неприятен характер“?
+0141_nepobedeniyat-7	1	GENERALISATION	PARAPHRASE	GENERALISATION		Какво е характерно за героите на Хемингуей според текста?
+0141_nepobedeniyat-7	3	PARAPHRASE		PARAPHRASE		Какво символизира „шахматният“ принцип в произведенията на Хемингуей?
+0141_nepobedeniyat-7	4	PARAPHRASE		PARAPHRASE		Какво представлява „морална победа“ в контекста на текстовете на Хемингуей?
+0141_nepobedeniyat-7	5	CAUSAL		CAUSAL		Какво място заема „Старецът и морето“ в творчеството на Хемингуей според текста и коя е причината за това?
+0141_nepobedeniyat-7	6	PARAPHRASE		PARAPHRASE		Как се отнася Сантяго към съдбата си?
+0141_nepobedeniyat-7	7	GENERALISATION		GENERALISATION		Какво е посланието на текста за борбата на човека?
+0141_nepobedeniyat-7	9	INFERENCE		INFERENCE		Кое обяснява най-точно защо Хемингуей е едновременно част от „загубеното поколение“ и извън него?
+0141_nepobedeniyat-7	10	INFERENCE		INFERENCE		Според автора трагичните финали в произведенията на Хемингуей са:
+0165_pod-antarktida-tlee-ekzotichen-vulkan	11	NEGATION		INFERENCE	NEGATION	Кое от следните твърдения не следва логически от информацията в текста?
+0165_pod-antarktida-tlee-ekzotichen-vulkan	12	INFERENCE		INFERENCE		Каква най-точно е причината за тревогата на учените?
+0172_prirodni-yazoviri-3	1	PARAPHRASE		PARAPHRASE		Какъв пряк ефект се наблюдава в резултат от изграждането на язовирна стена на река Ангара според текста?
+0172_prirodni-yazoviri-3	2	INFERENCE		INFERENCE		Кое обяснява най-точно защо водопадът Рипон вече не съществува?
+0172_prirodni-yazoviri-3	3	INFERENCE		INFERENCE		Каква е ролята на Бухтарминската ВЕЦ по отношение на язовирната стена и водохранилището?
+0172_prirodni-yazoviri-3	4	INFERENCE		INFERENCE		Авторът завършва с думите, че в Африка „девствената природа и съвременната техника съществуват рамо до рамо“. Кой факт от текста поставя най-сериозно под съмнение този извод?
+0172_prirodni-yazoviri-3	5	CALCULATION		CALCULATION		Площта на Белгия е около 30 500 кв. км. На каква част от площта на езерото Байкал, посочена в текста, се равнява тя?
+0172_prirodni-yazoviri-3	6	GENERALISATION		GENERALISATION		Какъв е основният материал, използван за изграждането на язовирните стени на описаните водохранилища?
+0172_prirodni-yazoviri-3	7	PARAPHRASE		PARAPHRASE		Кой воден басейн е в основата на водохранилището „Оуен фолс“?
+0172_prirodni-yazoviri-3	8	CALCULATION		CALCULATION		Колко вода приблизително съдържат всички останали пресни езера на Земята, взети заедно без Байкал, ако се изчисли по данните в текста?
+0172_prirodni-yazoviri-3	9	INFERENCE		INFERENCE		Кое обяснява най-точно защо водата на Байкал е толкова ценна, че езерото е наречено „планетарен резерв“?
+0172_prirodni-yazoviri-3	10	INFERENCE		INFERENCE		Какво е общото между трите описани водохранилища по информация от текста?
+0174_proben-polet	1	INFERENCE		INFERENCE		Каква е основната причина за избирането на Звездата на Барнард като цел на първия пробен полет?
+0174_proben-polet	2	INFERENCE		INFERENCE		Какъв е основният мотив за предприемане на междузвездни пътувания според текста?
+0174_proben-polet	3	CAUSAL		CAUSAL		Коя е най-вероятната причина дьо Сан да предлага толкова огромни космически кораби?
+0174_proben-polet	4	INFERENCE		INFERENCE		Какво се има предвид в текста под „хуманизиране“ на Галактиката?
+0174_proben-polet	5	PARAPHRASE		PARAPHRASE		Каква е прогнозираната година за начало на първата емиграционна вълна?
+0174_proben-polet	6	INFERENCE		INFERENCE		Какво се очаква да открият сондите, изпратени към близките звезди?
+0174_proben-polet	7	INFERENCE		INFERENCE		Какво се предвижда да се случи с поколенията, които ще пътуват на космическите кораби?
+0174_proben-polet	8	INFERENCE		INFERENCE		Защо според текста е важно да има изкуствена среда в космическите кораби?
+0174_proben-polet	9	INFERENCE		INFERENCE		Каква е основната идея зад проекта на Бернал за космически кораб?
+0174_proben-polet	10	INFERENCE		INFERENCE		Какво подсказва текстът за отношението на човечеството към космоса в бъдещето?
+0179_rast-1	12	CAUSAL		OTHER: Condition		Ако двама души от различни континенти създадат семейство, как би повлиял този факт върху детето им според логиката на текста?
+0181_rasteniyata-imat-chuvstva	1	INFERENCE		INFERENCE		Ако древните са вярвали, че дърветата могат да предсказват бъдещето, какво най-вероятно е било отношението им към тях?
+0181_rasteniyata-imat-chuvstva	2	INFERENCE		INFERENCE		Щом растенията реагират на нашите мисли и емоции, какво е значението на отношението ни към тях?
+0181_rasteniyata-imat-chuvstva	13	INFERENCE		INFERENCE		Как авторът използва наблюдението на Бакстър за „припадъка“ на растенията, за да изтълкува случая със своята ябълка?
+0185_samoleti-1	1	INFERENCE		INFERENCE		Какво внушение прави текстът относно бъдещето на свръхзвуковите пътнически самолети?
+0185_samoleti-1	2	NEGATION		INFERENCE	NEGATION	Кое от следните не е очакван ефект от високата аварийност на даден модел самолети?
+0185_samoleti-1	3	PARAPHRASE		PARAPHRASE		Коя държава първа се заема с конструирането на свръхзвукова гражданска авиация?
+0185_samoleti-1	5	PARAPHRASE		PARAPHRASE		Каква е основната критика към „Конкорд“, която ограничава разширяването на трасетата му?
+0185_samoleti-1	6	PARAPHRASE		PARAPHRASE		Какъв иновативен двигател изпитват руските специалисти в Казахстан?
+0185_samoleti-1	7	PARAPHRASE		PARAPHRASE		Според автора на текста кое обстоятелство е имало решаваща роля американците да прекратят работата по собствен свръхзвуков самолет?
+0185_samoleti-1	8	PARAPHRASE		PARAPHRASE		Каква е основната цел на американската програма Х-30?
+0185_samoleti-1	9	GENERALISATION		GENERALISATION		Какво според текста е общото между Франция, Великобритания, Русия, САЩ, Германия и Япония в контекста на свръхзвуковите самолети?
+0185_samoleti-1	10	INFERENCE		INFERENCE		Какви са главните причини за необходимостта от внедряване на свръхзвукови лайнери?
+0185_samoleti-1	11	NEGATION		INFERENCE	NEGATION	Кое от следните не е описано като тенденция в авиоинженерството през последното десетилетие на 20. век?
+0185_samoleti-1	12	INFERENCE		INFERENCE		С какво се отличава следващото поколение свръхзвуков самолет, разработван като част от британско-френското сътрудничество?
+0189_sladkiyat-lechitel	1	CAUSAL		CAUSAL		Каква е основната причина, поради която билката стевия е полезна за здравето според текста?
+0189_sladkiyat-lechitel	2	PARAPHRASE		PARAPHRASE		Какъв ефект има стевията върху нервната система според текста?
+0189_sladkiyat-lechitel	3	CAUSAL		CAUSAL		Каква е връзката между консумацията на рафинирана захар и здравето според текста?
+0189_sladkiyat-lechitel	4	CAUSAL		CAUSAL		Какво се случва с тялото, когато защитните му системи не могат да се справят с токсините?
+0189_sladkiyat-lechitel	5	NEGATION		INFERENCE	NEGATION	Кое от следните действия на стевията не е посочено като характеристика на адаптогените според текста?
+0189_sladkiyat-lechitel	6	PARAPHRASE		PARAPHRASE		Каква е разликата между стевиозид и отварата от листа на стевия според текста?
+0189_sladkiyat-lechitel	7	PARAPHRASE		PARAPHRASE		Какво препоръчва д-р Тодорова в допълнение към приема на стевия за постигане на оптимално здраве?
+0189_sladkiyat-lechitel	8	PARAPHRASE		PARAPHRASE		Как действат свободните радикали според текста?
+0189_sladkiyat-lechitel	9	CAUSAL		CAUSAL		Каква е ролята на калция в контекста на окисляването на организма, според текста?
+0189_sladkiyat-lechitel	10	PARAPHRASE		PARAPHRASE		Каква е основната разлика между стевията и аспартама, според текста?
+0189_sladkiyat-lechitel	11	NEGATION		INFERENCE	NEGATION	Кое от следните твърдения не следва логически от текста?
+0189_sladkiyat-lechitel	12	CAUSAL		CAUSAL		Коя е непосредствената причина за създаването на благоприятна среда за развитие на микроорганизми и ракови клетки в тялото според текста?
+0189_sladkiyat-lechitel	13	CAUSAL		CAUSAL		Кое твърдение обяснява как формата на прием определя лечебния ефект на растението?
+0189_sladkiyat-lechitel	14	CAUSAL		CAUSAL		Какъв е механизмът, по който натрупаните вредни вещества водят до заболявания в организма?
+0192_stakleni-dzhobove	5	INFERENCE		INFERENCE		Ако тектитите са образувани при сблъсък на Луната с метеорит, какво може да се предположи за честотата на подобни събития в миналото?
+0192_stakleni-dzhobove	6	INFERENCE		OTHER: Truth of a statement		Какво може да се каже за твърдението: Ако тектитите са лунни камъни, то те трябва да са образувани при сблъсък с комети?
+0192_stakleni-dzhobove	7	INFERENCE		OTHER: Truth of a statement		Какво може да се каже за твърдението: Ако аборигените използват тектитите за лекуване на болести, то те вярват в магическите им свойства?
+0192_stakleni-dzhobove	9	INFERENCE		OTHER: Truth of a statement		Вярно ли е твърдението: Ако учените са направили точни математически изчисления, които потвърждават, че тектитите могат да се приземят като рояк пчели, то те не се разсейват по време на пътуването си от Луната до Земята?
+0192_stakleni-dzhobove	10	CAUSAL		CAUSAL		Защо според текста древните народи наричат тектитите „посланици от небето“?
+0192_stakleni-dzhobove	11	INFERENCE		OTHER: Comparison of statements		Как се съотнася наблюдението, че тектитите се отличават от вулканичните стъкла, с хипотезата, която спечелва привърженици след снимките на обратната страна на Луната?
+0192_stakleni-dzhobove	13	SEQUENCE		OTHER: Sequence of events	SEQUENCE	Каква последователност в употребата на тектитите показват археологическите находки, описани в текста?
+0195_stambolov-1	11	INFERENCE		INFERENCE		Кое от следните заключения относно руската позиция намира основание в текста?
+0195_stambolov-1	12	NEGATION		INFERENCE	NEGATION	Кое от следните твърдения не може да бъде обосновано единствено въз основа на информацията в текста, но може да се подкрепи с допълнителни исторически сведения?
+0210_tektiti-ot-venera	1	INFERENCE		INFERENCE		Какво според текста трябва да има в състава на тектитите, ако произхождат от Венера?
+0210_tektiti-ot-venera	2	CAUSAL		CAUSAL		Каква е основната причина за високата температура на Венера според текста?
+0210_tektiti-ot-venera	3	NEGATION		INFERENCE	NEGATION	Кое от следните заключения не може да се направи въз основа на текста?
+0210_tektiti-ot-venera	4	PARAPHRASE		PARAPHRASE		Какво доказва стронциево-рубидиевият метод?
+0210_tektiti-ot-venera	5	SEQUENCE	PARAPHRASE	OTHER: Sequence of events, PARAPHRASE		Каква хипотетична връзка има между тектитите и теорията за унищожаването на Астеродия според текста?
+0210_tektiti-ot-venera	6	PARAPHRASE		PARAPHRASE		Кой факт първоначално затруднява привържениците на метеоритната хипотеза за произхода на тектитите?
+0210_tektiti-ot-venera	7	CAUSAL		CAUSAL		Кое наблюдение кара учените да предполагат възможна връзка между тектитите и кометите?
+0210_tektiti-ot-venera	8	GENERALISATION		GENERALISATION		При какви условия стъклените тела придобиват характерните форми на тектитите според описаните опити?
+0210_tektiti-ot-venera	9	CAUSAL		CAUSAL		Ако тектитите са отломки от Астеродия, какви са вероятните причини за това да се стопят на два пъти?
+0210_tektiti-ot-venera	10	INFERENCE		INFERENCE		Каква според текста е хипотетичната връзка между наличието на езера и тектитите  в районите с тектитни находища?
+0211_tektitite-intervyu	1	INFERENCE		INFERENCE		Каква според текста е вероятната причина за неравномерното разпределение на тектитите по земното кълбо?
+0211_tektitite-intervyu	2	INFERENCE		INFERENCE		Какво кара професор Долгов да смята, че произходът на тектитите е сложен въпрос?
+0211_tektitite-intervyu	3	PARAPHRASE		PARAPHRASE		По какво според автора споменатите в текста стъкла се различават от вулканичното?
+0211_tektitite-intervyu	4	PARAPHRASE		PARAPHRASE		Какво е необходимо, за да се разреши загадката с произхода на тектитите според текста?
+0211_tektitite-intervyu	5	PARAPHRASE		PARAPHRASE		Какво подсказва почти пълното отсъствие на вода в тектитите според текста?
+0211_tektitite-intervyu	6	PARAPHRASE		PARAPHRASE		Според автора високото съдържание на силициев двуокис в тектитие показва, че:
+0211_tektitite-intervyu	7	GENERALISATION		GENERALISATION		Какво е общото между тектитите, атомните импактити и метеоритните импактити по отношение на тяхното образуване?
+0211_tektitite-intervyu	8	INFERENCE		INFERENCE		Какво би потвърдило хипотезата за извънземен произход на тектитите най-категорично?
+0211_tektitite-intervyu	9	PARAPHRASE		PARAPHRASE		С какво цитираният в текста професор обяснява разликите в състава на тектитите?
+0211_tektitite-intervyu	10	PARAPHRASE		PARAPHRASE		Според текста химичният състав на тектитите е показателен за това, че:
+0211_tektitite-intervyu	11	INFERENCE		INFERENCE		Кой извод за тектитите следва от текста?
+0211_tektitite-intervyu	12	INFERENCE		INFERENCE		Какви сведения дава текста за произхода на тектитите?
+0212_teleskopostroeneto-prez-17-vek	1	PARAPHRASE		PARAPHRASE		Какво е основното предимство на системата на Кеплер пред зрителната тръба на Галилей при провеждане на астрономически наблюдения?
+0212_teleskopostroeneto-prez-17-vek	2	INFERENCE		INFERENCE		Каква е била основната причина за появата на аберации при използването на лещи с малко фокусно разстояние през XVII век?
+0212_teleskopostroeneto-prez-17-vek	3	INFERENCE		INFERENCE		С какво според текста Ян Хевелий се откроява сред създателите на телескопи?
+0212_teleskopostroeneto-prez-17-vek	4	PARAPHRASE		PARAPHRASE		По какво според текста телескопите на Хевелий се отличават от обичайните за времето си?
+0212_teleskopostroeneto-prez-17-vek	5	PARAPHRASE		PARAPHRASE		Какво представляват кометите според Хевелий?
+0212_teleskopostroeneto-prez-17-vek	6	PARAPHRASE		PARAPHRASE		С какво допринася Християн Хюйгенс за подобряване на телескопите?
+0212_teleskopostroeneto-prez-17-vek	7	INFERENCE		INFERENCE		Какво е открил Хюйгенс относно спътника на Сатурн Титан?
+0212_teleskopostroeneto-prez-17-vek	8	PARAPHRASE		PARAPHRASE		Какво е обяснението на Хюйгенс за наблюдаваните от него „звездообразни обекти“ около Сатурн, които впоследствие изчезват?
+0212_teleskopostroeneto-prez-17-vek	9	PARAPHRASE		PARAPHRASE		Каква според текста е основната функция на махалния часовник, конструиран от Хюйгенс?
+0212_teleskopostroeneto-prez-17-vek	10	INFERENCE		INFERENCE		Какъв тип окуляр разработва Хюйгенс?
+0212_teleskopostroeneto-prez-17-vek	11	INFERENCE		INFERENCE		Кое твърдение не противоречи на текста?
+0212_teleskopostroeneto-prez-17-vek	12	INFERENCE		INFERENCE		Кое от следните твърдения е вярно спрямо текста?
+0213_termoyadreno-1	1	INFERENCE		INFERENCE		Каква е основната разлика между процесите, протичащи в ядрения реактор и в атомната бомба?
+0213_termoyadreno-1	2	PARAPHRASE		PARAPHRASE		Каква е ролята на магнитното поле в термоядрените реактори?
+0213_termoyadreno-1	3	INFERENCE		INFERENCE		Защо се смята, че деутерият и тритият са подходяща суровина за получаване на термоядрено гориво?
+0213_termoyadreno-1	4	INFERENCE		INFERENCE		Какво представлява плазмата и защо е важна за термоядрените реакции?
+0213_termoyadreno-1	5	CAUSAL		CAUSAL		Защо според текста реакторите със забавени неутрони не могат да бъдат трайно решение на енергийния проблем?
+0213_termoyadreno-1	6	INFERENCE		INFERENCE		Какво е значението на откриването на радиоактивността от Бекерел?
+0213_termoyadreno-1	7	INFERENCE		INFERENCE		Ако слънцето черпи енергията си от термоядрен синтез, какво може да се заключи за потенциала на този процес?
+0213_termoyadreno-1	8	INFERENCE		INFERENCE		Каква е основната цел на международния проект ITER?
+0213_termoyadreno-1	9	INFERENCE		INFERENCE		Какво прави термоядреното гориво толкова привлекателна алтернатива?
+0213_termoyadreno-1	10	CALCULATION		CALCULATION		Колко килограма уран приблизително са нужни на реактор със забавени неутрони, за да замени 5 милиона килограма каменни въглища, ако се изчисли по данните в текста?
+0214_termoyadreno-2	1	PARAPHRASE		PARAPHRASE		Каква е основната разлика между реакторите, работещи с изкуствено забавени топлинни неутрони и тези с бързи неутрони?
+0214_termoyadreno-2	2	PARAPHRASE		PARAPHRASE		Какво е основното предимство на реакторите размножители?
+0214_termoyadreno-2	3	PARAPHRASE		PARAPHRASE		Защо добивът на уран-238 от соленоводните басейни се смята за икономически рентабилен?
+0214_termoyadreno-2	4	PARAPHRASE		PARAPHRASE		Каква е основната мотивация за съвместното разработване на реактори с по-голяма мощност от страните от Източния блок?
+0214_termoyadreno-2	5	PARAPHRASE		PARAPHRASE		Какви са основните проблеми, които трябва да бъдат решени при разработването на реактори с бързи неутрони?
+0214_termoyadreno-2	6	INFERENCE		INFERENCE		Какво е значението на участието на България в Международното стопанско обединение по ядрено приборостроене „Интератоминструмент“?
+0214_termoyadreno-2	7	PARAPHRASE		PARAPHRASE		Защо запасяването с големи количества евтино ядрено гориво може да бъде проблем?
+0214_termoyadreno-2	8	PARAPHRASE		PARAPHRASE		Каква е основната перспектива за бъдещото развитие на атомната енергетика според текста?
+0214_termoyadreno-2	9	PARAPHRASE		PARAPHRASE		Кои данни от текста показват докъде е стигнало развитието на атомната енергетика в България и какъв извод следва от тях?
+0214_termoyadreno-2	10	PARAPHRASE		PARAPHRASE		Как авторът на текста обяснява защо радиоактивните отпадъци са проблем?
+0214_termoyadreno-2	11	CALCULATION		CALCULATION		В бърз реактор има 10 килограма плутоний, от които изгарят 4 килограма. Колко плутоний ще има накрая според данните в текста?
+0214_termoyadreno-2	12	INFERENCE		INFERENCE		Кое твърдение е вярно според текста?
+0215_termoyadreno-3	1	INFERENCE		INFERENCE		Защо е важен деутерият като гориво за термоядрените електроцентрали?
+0215_termoyadreno-3	2	PARAPHRASE		PARAPHRASE		Каква е основната функция на магнитната изолация в термоядрените реактори?
+0215_termoyadreno-3	3	INFERENCE		INFERENCE		Какво представлява „Токамак“?
+0215_termoyadreno-3	4	CALCULATION		CALCULATION		Селище има 200 домакинства и всяко изразходва по 4 тона въглища годишно. Колко деутерий би заменил всичките въглища за една година, ако се изчисли по данните в текста?
+0215_termoyadreno-3	5	CALCULATION		CALCULATION		Населението нараства десет пъти, а термоядрената енергия се добива до границата, която авторът смята за разумна. Колко пъти ще се увеличи общата инсталирана мощност в света спрямо сегашната?
+0215_termoyadreno-3	6	INFERENCE		INFERENCE		Какво е ИНТОР?
+0215_termoyadreno-3	7	INFERENCE		INFERENCE		Каква е основната цел на международното сътрудничество в областта на термоядрената енергетика?
+0215_termoyadreno-3	8	INFERENCE		INFERENCE		Каква е ролята на лития в процеса на термоядрен синтез?
+0215_termoyadreno-3	9	INFERENCE		INFERENCE		Каква е прогнозата за енергийните ресурси, ако населението на Земята се увеличи десетократно?
+0215_termoyadreno-3	10	INFERENCE		INFERENCE		Какъв е приносът на българските учени в областта на атомната енергетика според текста?
+0218_turbe-1	1	GENERALISATION		GENERALISATION		Какво е основното предназначение на тюрбето според свидетелствата?
+0218_turbe-1	2	INFERENCE		INFERENCE		Каква информация е била изгубена завинаги за тюрбето?
+0218_turbe-1	3	PARAPHRASE		PARAPHRASE		Какво е отношението на християните към тюрбето според текста?
+0218_turbe-1	4	PARAPHRASE		PARAPHRASE		Каква е причината за първоначалното мълчание около съдбата на бабите?
+0218_turbe-1	5	CAUSAL		CAUSAL		Какъв е основният повод за разрушаването на тюрбето?
+0218_turbe-1	6	PARAPHRASE		PARAPHRASE		Каква е връзката между тюрбето и Тръстениклизаде Исмаил ага?
+0218_turbe-1	7	PARAPHRASE		PARAPHRASE		Какво е най-точното тълкувание на думата „акрабалар“ според текста?
+0218_turbe-1	8	INFERENCE		INFERENCE		Какво е най-вероятното значение на думата „баба“ според текста?
+0218_turbe-1	9	PARAPHRASE		PARAPHRASE		Какво предприемат мюсюлманите след отчуждаването на имота на джамията?
+0218_turbe-1	10	INFERENCE		INFERENCE		Кое поддържа вярата в силата на бабите дори и след разрушаването на тюрбето?
+0218_turbe-1	11	NEGATION		INFERENCE	NEGATION	Кое твърдение не съответства на информацията в текста?
+0218_turbe-1	12	PARAPHRASE		PARAPHRASE		Какво означава думата „баби“ в контекста на тюрбето?
+0218_turbe-1	13	PARAPHRASE		PARAPHRASE		Каква е съдбата на останките и паметниците на тримата духовници след отчуждаването на имота?
+0220_turbe-3	1	CAUSAL		CAUSAL		Каква е основната причина за съществуването на различни версии за съдбата на костите на тримата баби?
+0220_turbe-3	2	INFERENCE		INFERENCE		Какво е общото между трите баби – Зарифе, Тезверен и Синан?
+0220_turbe-3	3	INFERENCE		INFERENCE		Според Сейде Юсуфова какво е наказанието, което светците налагат на хората за проява на неуважение?
+0220_turbe-3	4	INFERENCE		INFERENCE		Коя е най-вероятната причина Мехмед Ахмедов да пренесе костите на бабите в дома си?
+0220_turbe-3	5	INFERENCE		INFERENCE		Според членовете на семейството на Мехмед Ахмедов каква е ролята на бабите в техния живот?
+0220_turbe-3	6	INFERENCE		INFERENCE		Каква е най-честата причина хората да посещават тюрбето?
+0220_turbe-3	7	CAUSAL		CAUSAL		Каква е връзката между сънищата на Ашме Юмерова и последвалите събития?
+0220_turbe-3	8	INFERENCE		INFERENCE		С какво тюрбето в двора на Ашме Юмерова се отличава от тюрбето в двора на Мехмед Ахмедов?
+0220_turbe-3	9	INFERENCE		INFERENCE		Какво смятат повечето вярващи за вероятността гробът на бабите да е празен?
+0220_turbe-3	10	INFERENCE		INFERENCE		Как ходжите обясняват червените петна по изгубената рокля, за която разказват жените от семейството на Мехмед Ахмедов?
+0223_ukrotyavane-na-oganya-3	1	INFERENCE		INFERENCE		Коя е основната трудност в работата на експертите от противопожарната охрана, ако се съди по шегата на криминалистите?
+0223_ukrotyavane-na-oganya-3	2	INFERENCE		INFERENCE		Какво е общото между младите и опитните специалисти в Научната лаборатория по пожарна безопасност?
+0223_ukrotyavane-na-oganya-3	3	CAUSAL		CAUSAL		Защо е важно да се открият причините за възникналите пожари?
+0223_ukrotyavane-na-oganya-3	4	CAUSAL		CAUSAL		Каква е основната цел на специалната схема за преработване на пожароизвестителната уредба?
+0223_ukrotyavane-na-oganya-3	5	PARAPHRASE		PARAPHRASE		Какво показва новият рентгенографски метод за изследване на късите съединения?
+0223_ukrotyavane-na-oganya-3	6	INFERENCE		INFERENCE		Защо според автора усилията на противопожарната охрана няма да бъдат достатъчни сами по себе си?
+0223_ukrotyavane-na-oganya-3	7	GENERALISATION		GENERALISATION		Каква е връзката между работата на младите огнеборци и световните тенденции в пожарогасенето?
+0223_ukrotyavane-na-oganya-3	8	PARAPHRASE		PARAPHRASE		Какво представлява пенол М-90?
+0223_ukrotyavane-na-oganya-3	9	GENERALISATION	PARAPHRASE	GENERALISATION		Какво е общото между системата за автоматично гасене на пожари с въглероден двуокис, веществото пенол-90 и огнезащитната боя КЧ-51?
+0223_ukrotyavane-na-oganya-3	10	GENERALISATION		GENERALISATION		Какво може да се заключи за българската противопожарна охрана от текста?
+0227_vselenata-e-zhiva	1	PARAPHRASE		CAUSAL		Какво би се случило според текста, ако първоначалното разширение на Вселената беше протекло с по-слаба интензивност?
+0227_vselenata-e-zhiva	2	PARAPHRASE		PARAPHRASE		Каква е позицията на съвременната физика относно Вселената според текста?
+0227_vselenata-e-zhiva	3	CAUSAL		CAUSAL		Какъв пример с водородния атом дава текстът, за да подкрепи идеята за фино настроената Вселена?
+0227_vselenata-e-zhiva	4	CAUSAL		CAUSAL		Как биха протичали термоядрените реакции, ако масата на неутрона беше различна?
+0227_vselenata-e-zhiva	5	INFERENCE		INFERENCE		Каква е основната цел на учените според текста?
+0227_vselenata-e-zhiva	6	GENERALISATION		GENERALISATION		Кои са поддръжниците на идеята за живата Вселена според текста?
+0227_vselenata-e-zhiva	7	PARAPHRASE		PARAPHRASE		Какво представлява сингулярността?
+0227_vselenata-e-zhiva	8	PARAPHRASE		PARAPHRASE		Как може да се характеризира процесът, чрез който Вселената се е разширила след Големия взрив?
+0227_vselenata-e-zhiva	9	GENERALISATION		GENERALISATION		Какво се има предвид под аналогията със сушена слива, използвана от учените, за да обяснят характера на първоначалното раздуване на Вселената?
+0227_vselenata-e-zhiva	10	PARAPHRASE		PARAPHRASE		Каква е първата голяма загадка, свързана с разширението на Вселената?
+0227_vselenata-e-zhiva	11	NEGATION		INFERENCE	NEGATION	11. Коя от следните хипотези не е представена като научно обосновано предположение?
+0227_vselenata-e-zhiva	12	INFERENCE		INFERENCE		12. Какво се има предвид в текста под „уцелване в десетката“?
+0227_vselenata-e-zhiva	13	CAUSAL		CAUSAL		При какви условия съществуването на биологичен живот в нашата Вселена би било невъзможно според текста?
+0227_vselenata-e-zhiva	14	INFERENCE		INFERENCE		Какво означава изразът „уцелване в десетката“ според текста?
+0227_vselenata-e-zhiva	15	PARAPHRASE		PARAPHRASE		Каква идея стои зад израза „акуширал тъй фино още в процеса на раждането“ в текста?
+0229_zaratustra	1	INFERENCE		INFERENCE		Как авторът обяснява защо с неговия шофьор и гид ядат толкова необичайна смесица от плодове?
+0229_zaratustra	2	PARAPHRASE		PARAPHRASE		Каква според текста е връзката между зороастризма и останалите споменати религии?
+0229_zaratustra	3	PARAPHRASE		PARAPHRASE		С какво се различават погребалните практики на зороастрийците в Иран днес спрямо традицията?
+0229_zaratustra	4	INFERENCE		INFERENCE		Как се обяснява в текста фактът, че кулите на тишината в Индия се използват все по-рядко?
+0229_zaratustra	5	PARAPHRASE		PARAPHRASE		Как авторът представя отношението на западната цивилизация към тялото на починалия?
+0229_zaratustra	6	PARAPHRASE		PARAPHRASE		Каква е връзката на зороастризма с индоевропейското минало?
+0229_zaratustra	7	PARAPHRASE		PARAPHRASE		Каква е ролята на лешоядите в зороастризма?
+0229_zaratustra	8	GENERALISATION		GENERALISATION		Как може да се обобщят чувствата и мислите на автора при посещението му в храма на огъня?
+0229_zaratustra	9	PARAPHRASE		PARAPHRASE		Какъв е проблемът с използването на кучета при погребалните ритуали на зороастрийците в Индия?
+0229_zaratustra	10	GENERALISATION		GENERALISATION		Какво е характерно за дуалистичните религии?
+0229_zaratustra	11	PARAPHRASE		PARAPHRASE		В какъв контекст се споменават даряването на органи и зороастрийските погребални ритуали?
+0229_zaratustra	12	INFERENCE		INFERENCE		Кое от следните твърдения най-точно описва причината авторът да споменава манастирите, в които се служи на арамейски, надписа на викинга, римския силоз за зърно и древното маслиново дърво?
+0230_zeleni-alternativi	1	SEQUENCE		INFERENCE	SEQUENCE	В каква последователност според текста се случват ядрената авария в Чернобил, протестите в Русе и създаването на „Екогласност“?
+0230_zeleni-alternativi	2	PARAPHRASE		PARAPHRASE		Какъв е основният мотив за протестите на хипипоколението през 1968 г.?
+0230_zeleni-alternativi	3	PARAPHRASE		PARAPHRASE		Какъв е ефектът от ядрената катастрофа в Чернобил за България?
+0230_zeleni-alternativi	4	PARAPHRASE		PARAPHRASE		Какво представляват екопътеките според текста?
+0230_zeleni-alternativi	5	PARAPHRASE		PARAPHRASE		Какво е отношението на текста към консуматорството?
+0230_zeleni-alternativi	6	INFERENCE		INFERENCE		Каква е основната идея, която обединява различните течения на пермакултурата?
+0230_zeleni-alternativi	7	PARAPHRASE		PARAPHRASE		Какво е отношението на автора към съвременната представа за „нормален живот“?
+0230_zeleni-alternativi	8	CALCULATION		CALCULATION		С приблизително колко години изостават според текста първите опити за екотуризъм в България спрямо екологичния туризъм на Запад?
+0230_zeleni-alternativi	9	PARAPHRASE		PARAPHRASE		Какво според текста е предизвикало първите протестни действия в България?
+0230_zeleni-alternativi	10	INFERENCE		INFERENCE		Какво показва сравнението за 1968 г. на Запад и в България според текста?
+0230_zeleni-alternativi	11	INFERENCE		INFERENCE		11. Кой се превръща в двигател на движението за опазване на околната среда?
+0230_zeleni-alternativi	12	GENERALISATION		GENERALISATION		Каква според текста е тенденцията в развитието на така наречените пермакултурни общности в България?
+0231_zhivi-mesta	1	CAUSAL		CAUSAL		Каква е основната причина за увеличаване на броя на т.нар. „живи места“ в България?
+0231_zhivi-mesta	10	INFERENCE		INFERENCE		Какъв извод може да се направи от твърдението, че дауншифтърите са против излишните разходи, свързани с живота в големите градове?
+0231_zhivi-mesta	11	NEGATION		INFERENCE	NEGATION	Кое от твърденията не следва логически от текста?
+0231_zhivi-mesta	13	INFERENCE		OTHER: Comparison of statements		Как се отнасят твърденията, че пермакултурните общности се създават извън съществуващите населени места и че ентусиастите заселват изоставени села?
+0231_zhivi-mesta	15	CALCULATION		CALCULATION, OTHER: Truth of a statement		Кое от следните твърдения съответства на данните в текста?

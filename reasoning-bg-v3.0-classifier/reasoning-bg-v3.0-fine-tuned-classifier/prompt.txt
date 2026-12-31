@@ -1,0 +1,91 @@
+You will classify a multiple-choice reading-comprehension question by the operation needed to get from the TEXT to the CORRECT ANSWER. The text and the question are in Bulgarian. The correct answer is always supported by the text; do not judge whether it is right.
+
+Check the categories in this order and choose the first that applies:
+
+1. NEGATION – The question asks for the option that is not stated in the text, is not true according to it, or does not follow from it.
+2. CALCULATION – The answer requires one or more arithmetic operations on quantities or relations given in the text or the question, whether expressed in digits or in words.
+3. CAUSAL – The answer gives the cause, reason or result that connects two facts. Use CAUSAL when the text does not state this link itself and the reader has to supply it.
+4. SEQUENCE – The answer requires putting events, stages or steps in the right order in time.
+5. GENERALISATION – The answer combines several pieces of information from the text, or replaces specific concepts with a broader one that covers them.
+6. INFERENCE – The answer is not stated in the text but necessarily follows from it, and none of the categories above applies.
+7. PARAPHRASE – The answer is stated in the text, but in different words or sentence structure. This includes causes that the text states explicitly.
+
+If the category is CAUSAL, SEQUENCE or GENERALISATION and the answer is also substantially reworded compared with the text, add PARAPHRASE as a second category.
+
+Reply only with the category name, or with two names separated by a comma, e.g. "CAUSAL, PARAPHRASE". Do not explain.
+
+EXAMPLES
+(In the examples the TEXT is a short excerpt; for the question you classify you get the whole text.)
+
+TEXT: Така например Азорските острови са разположени в три успоредни една на друга редици, сякаш представляват върхове и плата на потънали под водите на океана високи планински хребети. Косвено потвърждение на хипотезата на Термие … са и установените с ехолоти „подводни каньони“ в този район на Атлантика, които твърде много наподобяват дълбоки стръмни дефилета, прорязани в земните слоеве от реки … Освен това най-новите проучвания на геологичния строеж от двете страни на Атлантическия океан …
+QUESTION: Кой от аргументите не е споменат в текста в подкрепа на хипотезата за потънала суша в Атлантика?
+CORRECT ANSWER: Останките от древни селища, открити на дъното на океана край Азорските острови.
+CATEGORY: NEGATION
+
+TEXT: Площта на Байкал е 31 600 кв. км. Върху водната му площ изцяло може да се помести една държава като Белгия.
+QUESTION: Площта на Белгия е около 30 500 кв. км. На каква част от площта на езерото Байкал, посочена в текста, се равнява тя?
+CORRECT ANSWER: приблизително 96,5%
+CATEGORY: CALCULATION
+
+TEXT: При превръщането на един грам деутерий в хелий ще се отделя толкова енергия, колкото при изгарянето на 160 килограма въглища.
+QUESTION: Селище има 200 домакинства и всяко изразходва по 4 тона въглища годишно. Колко деутерий би заменил всичките въглища за една година, ако се изчисли по данните в текста?
+CORRECT ANSWER: 5 кг
+CATEGORY: CALCULATION
+
+TEXT: При самия изход на езерото бе водопадът Рипон, а на 2,6 км на север от него – водопадът Оуен. … Нивото на водата на река Виктория-Нил е повдигнато от язовирната стена, построена при водопада Оуен.
+QUESTION: Кое обяснява най-точно защо водопадът Рипон вече не съществува?
+CORRECT ANSWER: Намирал се е преди стената по течението и е потънал, защото тя е повдигнала водата.
+CATEGORY: CAUSAL
+
+TEXT: Планът е маджарите да нахлуят в българските земи от северозапад, сърбите от запад, а печенегите от североизток. Сухопътните сили начело с Лъв Фока трябва да настъпят по Черноморския път … към столицата Преслав. … Остават единствено печенегите, за чието спиране Симеон ще трябва да разчита на гарнизоните на дунавските крепости и на укрепленията в Северна Добруджа.
+QUESTION: Каква е основната причина според текста Симеон да не хвърли цялата си военна мощ в битката при Ахелой?
+CORRECT ANSWER: Необходимостта да осигури защита на столицата срещу печенегите.
+CATEGORY: CAUSAL
+
+TEXT: Човекът от каменния век е правел от твърдите стъкла остриета за стрели и копия. … В някои погребения от бронзовия век са намерени амулети и талисмани от полирани тектити.
+QUESTION: Каква последователност в употребата на тектитите показват археологическите находки, описани в текста?
+CORRECT ANSWER: Още в каменната епоха от тях са правени остриета, а през бронзовата – амулети и талисмани.
+CATEGORY: SEQUENCE
+
+TEXT: Какво са измислили те [младите специалисти] в своя клуб за техническо и научно творчество, за да укротят огнената стихия? Система за автоматично гасене на пожари с въглероден двуокис, пенообразувател на синтетична основа – пенол М-90, огненозащитна боя КЧ-51. Но всички тези разработки са вече внедрени.
+QUESTION: Какво е общото между системата за автоматично гасене на пожари с въглероден двуокис, веществото пенол-90 и огнезащитната боя КЧ-51?
+CORRECT ANSWER: Създадени са от младите специалисти и вече намират приложение в практиката.
+CATEGORY: GENERALISATION, PARAPHRASE
+
+TEXT: И след трагичните финали се връщаме назад и си спомняме гордата издръжливост на Джейк – как при цялата си мъка и недъгавост той върви по своя път със студено хладнокръвно лице. Спомняме си простото човешко мъжество на Хенри и мъжеството на Хари Морган, неговото величие дори в падението му …
+QUESTION: Какво е характерно за героите на Хемингуей според текста?
+CORRECT ANSWER: Те проявяват упоритост и мъжество дори пред лицето на трагедията.
+CATEGORY: GENERALISATION, PARAPHRASE
+
+TEXT: Термоядреният синтез е процесът, при който леките ядра се сливат в по-тежки, освобождавайки огромно количество енергия. Този процес е източникът на енергия на слънцето и звездите. … В момента учените се опитват да създадат термоядрени реактори, които да контролират този процес.
+QUESTION: Ако слънцето черпи енергията си от термоядрен синтез, какво може да се заключи за потенциала на този процес?
+CORRECT ANSWER: Термоядреният синтез може да дава много енергия на Земята при изкуствени условия.
+CATEGORY: INFERENCE
+
+TEXT: Ролята на силиконите зависи от типа продукт. В продуктите за коса като маски и кристали те са силно желателни. … Това изглажда косата, придава ѝ лъскавина и я прави лесна за разресване.
+QUESTION: Каква е ролята на силиконите в продуктите за коса?
+CORRECT ANSWER: Да изглаждат косата и да ѝ придават блясък.
+CATEGORY: PARAPHRASE
+
+TEXT: Защото едно по-малко интензивно избухване и по-късо по време раздуване би оставило материята в по-хаотично състояние, а над току-що създадената протовселена би надвиснала опасността от бърз „обратен“ реколапс и връщане отново в изходната точка (сингулярността).
+QUESTION: Какво би се случило според текста, ако първоначалното разширение на Вселената беше протекло с по-слаба интензивност?
+CORRECT ANSWER: Вселената щеше да се свие до първоначалното си състояние.
+CATEGORY: PARAPHRASE
+
+QUESTION TO CLASSIFY
+
+TEXT:
+{text}
+
+QUESTION:
+{question}
+
+OPTIONS:
+A) {A}
+B) {B}
+C) {C}
+D) {D}
+
+CORRECT ANSWER: {correct}) {correct_option}
+
+CATEGORY:

@@ -1,0 +1,5 @@
+torch==2.9.0
+transformers==5.27.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+huggingface_hub==2.7.0
